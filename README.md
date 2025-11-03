@@ -11,7 +11,7 @@ The goal of this project is to build a **logistic regression model** capable of 
 The model uses cleaned datasets from the 2022 and 2023 NFL seasons and leverages key features such as scoring trends, offensive efficiency, and recent performance metrics.
 
 **Core steps include:**
-1. Loading and cleaning historical play-by-play data from CSVs  
+1. Loading and cleaning historical play by play data from CSVs  
 2. Merging datasets across seasons to build a unified training set  
 3. Creating feature variables representing team strengths and game contexts  
 4. Training a logistic regression model using `scikit-learn`  
@@ -57,7 +57,6 @@ It correctly predicted **12 out of 16** matchups (75% accuracy).
 | LV | KC | 0.1626 |
 
 **Model Accuracy:** `12 / 16 = 75%`  
-**Top Prediction:** Minnesota Vikings over Chicago Bears (95.8% confidence)
 
 ---
 
@@ -102,11 +101,7 @@ nfl_predictor/
 
 ## 👨‍💻 Author
 
-**Jimmy Conti**  
+**Leonardo Conti**  
 University of Maryland — B.S. Computer Science, Business Minor  
-📍 Data Science | Machine Learning | Sports Analytics  
-📫 [LinkedIn](https://www.linkedin.com) • [GitHub](https://github.com/yourusername)
 
 ---
-
-### ⭐️ If you found this project interesting, consider starring the repo!
